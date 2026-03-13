@@ -375,7 +375,7 @@ StateComparisonChart (independiente: hace sus propias 32 llamadas por estado)
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/TU_USUARIO/INEGI-Dashboard.git
+git clone https://github.com/kosmolovacodev/INEGI-Dashboard.git
 cd INEGI-Dashboard
 ```
 
