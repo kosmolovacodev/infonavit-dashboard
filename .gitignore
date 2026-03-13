@@ -1,0 +1,27 @@
+# ─── Backend ──────────────────────────────────────────────────────────────────
+Back/bin/
+Back/obj/
+Back/*.user
+Back/.vs/
+Back/appsettings.json          # contains real token — never commit
+!Back/appsettings.example.json
+
+# ─── Frontend ─────────────────────────────────────────────────────────────────
+Front/node_modules/
+Front/dist/
+Front/.quasar/
+Front/.env
+!Front/.env.example
+
+# ─── OS / Editor ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/settings.json
+.idea/
+*.suo
+*.user
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*

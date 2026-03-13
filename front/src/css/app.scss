@@ -1,0 +1,26 @@
+.stat-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12) !important;
+  }
+}
+
+.chart-canvas-wrapper {
+  position: relative;
+  min-height: 300px;
+}
+
+.dashboard-page {
+  background-color: #f4f6f8;
+
+  .body--dark & {
+    background-color: #121212;
+  }
+}
+
+.mono {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.85em;
+}

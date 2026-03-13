@@ -1,0 +1,34 @@
+{
+  "name": "inegi-dashboard-front",
+  "version": "1.0.0",
+  "description": "INEGI Economic Indicators Dashboard — Frontend",
+  "productName": "INEGI Dashboard",
+  "author": "",
+  "private": true,
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "lint": "eslint --ext .js,.vue ./src"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.16.9",
+    "axios": "^1.6.8",
+    "chart.js": "^4.4.2",
+    "leaflet": "^1.9.4",
+    "quasar": "^2.15.4",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^1.9.3",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "eslint": "^8.57.0",
+    "eslint-plugin-vue": "^9.23.0",
+    "vite": "^5.2.0"
+  },
+  "engines": {
+    "node": ">= 18.0.0",
+    "npm": ">= 6.13.4",
+    "yarn": ">= 1.21.1"
+  }
+}
